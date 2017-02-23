@@ -20,7 +20,7 @@ Once the image is captured it will be displayed in Sign Up page as shown below.
 
 Once Image is selected either by using Camera/Gallery, then all the details such as Name,Email,Password and Address has to be entered before clicking on 'Sign Up'. The Address field is either auto-filled (if GPS is on) or any manual address can be selected. Once Sign Up button is clicked then it will be redirected to Home page that contain Google Map with Marked location as the Address selected in Signup page. Also at the marker the image that is selected during registration will be displayed as shown below. Location Manager is used to display the selected address on Google Maps based on Latitude and Longitude of the Address.
 
-The below are the two screenshots of Map Location for image selected from Gallery.
+The below are the two screenshots of Map Location for image selected from Gallery(These are the images when my android device is connected).
 
 ![](https://github.com/sindhumudireddy16/Labassignment5/blob/master/documents/Screenshot_2017-02-23-07-16-08-720_com.example.sindhu.mapsconfirm.png)
 
