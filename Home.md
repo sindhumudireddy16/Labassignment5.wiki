@@ -10,4 +10,6 @@ In the Login page the user can Login by giving Email-id and Password.
 
 ![](https://github.com/sindhumudireddy16/Labassignment5/blob/master/documents/login1.PNG)
 
+![](https://github.com/sindhumudireddy16/Labassignment5/blob/master/documents/signup%20page.PNG)
+
 
